@@ -1,0 +1,119 @@
+.auth-page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.auth-left {
+  flex: 1;
+  background: linear-gradient(135deg, #1a3c5e 0%, #2d6a9f 100%);
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.auth-left .navbar-brand { color: white; text-decoration: none; }
+.auth-left .navbar-brand span { color: #e8a838; }
+
+.auth-left-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 380px;
+}
+
+.auth-left-content h2 {
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 0.75rem;
+}
+
+.auth-left-content p {
+  color: rgba(255,255,255,0.75);
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.auth-features { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.auth-feature {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.85);
+}
+
+.auth-feature-icon {
+  width: 22px; height: 22px;
+  background: rgba(232,168,56,0.2);
+  color: #e8a838;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.auth-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: #f8f9fb;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 2.5rem;
+}
+
+.auth-title {
+  font-size: 1.6rem;
+  color: #1a1f2e;
+  margin-bottom: 0.3rem;
+}
+
+.auth-subtitle {
+  font-size: 0.88rem;
+  color: #8896a5;
+  margin-bottom: 1.5rem;
+}
+
+.auth-subtitle a {
+  color: #1a3c5e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-error {
+  background: #fde8e8;
+  color: #c0392b;
+  padding: 0.65rem 1rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+  border: 1px solid #f5c6c6;
+}
+
+.demo-section {
+  background: #f0f5fc;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.demo-label {
+  font-size: 0.78rem;
+  color: #8896a5;
+  margin-bottom: 0.5rem;
+}
+
+.demo-buttons { display: flex; gap: 0.5rem; }
+
+@media (max-width: 768px) {
+  .auth-left { display: none; }
+}
